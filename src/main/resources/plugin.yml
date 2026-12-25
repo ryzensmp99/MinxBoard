@@ -1,0 +1,35 @@
+name: MinxBoard
+version: '${project.version}'
+main: com.minxsmp.minxboard.MinxBoardPlugin
+api-version: '1.21'
+authors: [ MinxSMP ]
+description: Scoreboard, Tablist, Holograms, and Leaderboards for MinxSMP.
+softdepend: [ Vault, LuckPerms, PlaceholderAPI, GriefPrevention, AdvancedLandClaim ]
+
+commands:
+  minxboard:
+    description: Main MinxBoard administration command.
+    aliases: [ mb ]
+    usage: /mb <reload|tab|holo>
+  sb:
+    description: Toggle or reload the MinxBoard scoreboard.
+    aliases: [ scoreboard ]
+    usage: /sb <toggle|reload>
+  leaderboard:
+    description: Open the server leaderboard GUI.
+    aliases: [ lb, top ]
+    usage: /leaderboard
+
+permissions:
+  minxboard.admin:
+    description: Allows full administrative access to MinxBoard.
+    default: op
+  minxboard.sb:
+    description: Allows toggling personal scoreboard visibility.
+    default: true
+  minxboard.tab.toggle:
+    description: Allows toggling custom tab formatting.
+    default: true
+  minxboard.leaderboard:
+    description: Allows opening the leaderboard GUI.
+    default: true
