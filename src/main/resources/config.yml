@@ -1,0 +1,114 @@
+server-ip: "play.minxsmp.net"
+update-interval-ticks: 20
+
+scoreboard:
+  enabled: true
+  title-interval-ticks: 10
+  titles:
+    - "&#FFAA00&lᴍɪɴxsᴍᴘ"
+    - "&#FFBB22&lᴍɪɴxsᴍᴘ"
+    - "&#FFDD55&lᴍɪɴxsᴍᴘ"
+    - "&#FFFFFF&lᴍɪɴxsᴍᴘ"
+  unclaimed-text: "Unclaimed"
+  no-owner-text: "None"
+  lines:
+    - "&#555555&m------------------"
+    - "&#FFAA00&lProfile"
+    - " &#AAAAAA▪ &#FFFFFFPlayer: &#FFD580%player%"
+    - " &#AAAAAA▪ &#FFFFFFRank: %rank%"
+    - " &#AAAAAA▪ &#FFFFFFMoney: &#55FF55$%money%"
+    - "&#555555 "
+    - "&#FFAA00&lStats"
+    - " &#AAAAAA▪ &#FFFFFFKills: &#FF5555%kills% &#555555| &#FFFFFFDeaths: &#AAAAAA%deaths%"
+    - " &#AAAAAA▪ &#FFFFFFPlaytime: &#55FFFF%playtime%"
+    - "&#555555  "
+    - "&#FFAA00&lLand Claim"
+    - " &#AAAAAA▪ &#FFFFFFClaim: &#AAFFAA%claim_name% &#555555(&#CCCCCC%claim_owner%&#555555)"
+    - " &#AAAAAA▪ &#FFFFFFBlocks: &#FFD580%claim_blocks%"
+    - "&#555555&m----- &#FFAA00%server_ip% &#555555&m-----"
+
+tab:
+  enabled: true
+  update-interval-ticks: 20
+  header:
+    - ""
+    - "&#FFAA00&lᴍɪɴxsᴍᴘ &#555555| &#FFFFFFSurvival SMP"
+    - "&#AAAAAAOnline: &#55FF55%online%&#555555/&#FFFFFF%max_players% &#555555• &#AAAAAAPing: %ping_color%%ping%ms"
+    - ""
+  footer:
+    - ""
+    - "&#AAAAAAKills: &#FF5555%kills% &#555555• &#AAAAAABalance: &#55FF55$%money%"
+    - "&#FFAA00%server_ip%"
+    - ""
+  player-format: "%rank_prefix% &#FFFFFF%player% %ping_color%%ping%ms"
+  ping-colors:
+    good-threshold: 80
+    medium-threshold: 150
+    good: "&#55FF55"
+    medium: "&#FFAA00"
+    high: "&#FF5555"
+
+holograms:
+  update-interval-ticks: 100
+  top-limit: 10
+  templates:
+    spawn:
+      lines:
+        - "&#FFAA00&lWelcome to ᴍɪɴxsᴍᴘ"
+        - "&#FFFFFFSurvival SMP • Season 1"
+        - "&#555555&m--------------------"
+        - "&#AAAAAAPlayers Online: &#55FF55%online%&#555555/&#FFFFFF%max_players%"
+        - "&#AAAAAAUse &#FFAA00/leaderboard &#AAAAAAto view top stats!"
+        - "&#FFAA00%server_ip%"
+    topkills:
+      title: "&#FF5555&l⚔ TOP KILLS ⚔"
+      line-format: "&#FFAA00#%rank% &#FFFFFF%player% &#555555- &#FF5555%value% Kills"
+      empty-line: "&#777777No data yet"
+      footer: "&#AAAAAAUpdated automatically"
+    topbalance:
+      title: "&#55FF55&l$ TOP BALANCE $"
+      line-format: "&#FFAA00#%rank% &#FFFFFF%player% &#555555- &#55FF55%value%"
+      empty-line: "&#777777No data yet"
+      footer: "&#AAAAAAUpdated automatically"
+    topdeaths:
+      title: "&#AAAAAA&l☠ TOP DEATHS ☠"
+      line-format: "&#FFAA00#%rank% &#FFFFFF%player% &#555555- &#AAAAAA%value% Deaths"
+      empty-line: "&#777777No data yet"
+      footer: "&#AAAAAAUpdated automatically"
+    topplaytime:
+      title: "&#55FFFF&l⌚ TOP PLAYTIME ⌚"
+      line-format: "&#FFAA00#%rank% &#FFFFFF%player% &#555555- &#55FFFF%value%"
+      empty-line: "&#777777No data yet"
+      footer: "&#AAAAAAUpdated automatically"
+
+leaderboard-gui:
+  title: "&#FFAA00&lMinxBoard &#555555» &#FFFFFFLeaderboard"
+  categories:
+    kills: "&#FF5555&lTop Kills"
+    balance: "&#55FF55&lTop Balance"
+    deaths: "&#AAAAAA&lTop Deaths"
+    playtime: "&#55FFFF&lTop Playtime"
+
+messages:
+  prefix: "&#FFAA00&lMinxBoard &#555555» &#FFFFFF"
+  no-permission: "&#FF5555You do not have permission to do that."
+  player-only: "&#FF5555This command can only be used by players."
+  reloaded: "&#55FF55Configuration and modules reloaded successfully."
+  sb-reloaded: "&#55FF55Scoreboard reloaded successfully."
+  sb-enabled: "&#55FF55Scoreboard enabled."
+  sb-disabled: "&#FF5555Scoreboard disabled."
+  tab-reloaded: "&#55FF55Tablist reloaded successfully."
+  tab-enabled: "&#55FF55Custom tablist enabled."
+  tab-disabled: "&#FF5555Custom tablist disabled."
+  holo-usage: "&#FFAA00Usage: &#FFFFFF/mb holo <create|remove|move|list>"
+  holo-invalid-type: "&#FF5555Invalid hologram type! Available: &#FFFFFFspawn, topkills, topbalance, topdeaths, topplaytime"
+  holo-created: "&#55FF55Created hologram &#FFD580%id% &#55FF55(type: &#FFFFFF%type%&#55FF55)."
+  holo-removed: "&#55FF55Removed nearest hologram &#FFD580%id%&#55FF55."
+  holo-moved: "&#55FF55Moved nearest hologram &#FFD580%id% &#55FF55to your location."
+  holo-none-nearby: "&#FF5555No hologram found within 10 blocks."
+  holo-list-header: "&#FFAA00Active Holograms (&#FFFFFF%count%&#FFAA00):"
+  holo-list-empty: "&#AAAAAAThere are no holograms created yet."
+  holo-list-entry: " &#AAAAAA▪ &#FFD580%id% &#555555(%type%) &#AAAAAA@ &#FFFFFF%world% %x%, %y%, %z%"
+  mb-usage: "&#FFAA00Usage: &#FFFFFF/mb <reload|tab|holo>"
+  sb-usage: "&#FFAA00Usage: &#FFFFFF/sb <toggle|reload>"
+  tab-usage: "&#FFAA00Usage: &#FFFFFF/mb tab <toggle|reload>"
